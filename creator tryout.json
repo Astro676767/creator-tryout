@@ -1,0 +1,154 @@
+{
+  "replacement_rules": [
+    {
+      "name": "dn",
+      "replace_ids": [
+        2108545280,
+        10196550667,
+        14147882149,
+        103020541883227,
+        89972436184102,
+        12261813110
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\New Project 2.png"
+    },
+    {
+      "name": "ft",
+      "replace_ids": [
+        14147882761,
+        12261809766,
+        135908632589654,
+        84214501374682,
+        10196550367,
+        2108482231
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\New Project.png"
+    },
+    {
+      "name": "lf",
+      "replace_ids": [
+        14147883091,
+        135908632589654,
+        84214501374682,
+        2108482395,
+        12261809766,
+        10196550128
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\New Project 2.png"
+    },
+    {
+      "name": "rt",
+      "replace_ids": [
+        14147882405,
+        135908632589654,
+        84214501374682,
+        2108482542,
+        12261809766,
+        10196549902
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\New Project 2.png"
+    },
+    {
+      "name": "up",
+      "replace_ids": [
+        14147881297,
+        72960281658487,
+        92138082970751,
+        2108482676,
+        10196567794,
+        12261813678
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\New Project 2.png"
+    },
+    {
+      "name": "bk",
+      "replace_ids": [
+        2108482005,
+        14147881792,
+        135908632589654,
+        84214501374682,
+        10196550937,
+        12261809766
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\New Project.png"
+    },
+    {
+      "name": "arena",
+      "replace_ids": [
+        7658055825
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\arena .png"
+    },
+    {
+      "name": "load in song",
+      "replace_ids": [
+        6384899588
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\audio.mp3"
+    },
+    {
+      "name": "slide",
+      "replace_ids": [
+        16737738420
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\crystal-chime.mp3"
+    },
+    {
+      "name": "double jump",
+      "replace_ids": [
+        16770456156,
+        16492958314
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\first huss.mp3"
+    },
+    {
+      "name": "font (hope this works)",
+      "replace_ids": [
+        12187323909,
+        12187323909,
+        12187320363,
+        12187354260,
+        12187342816,
+        12187280273,
+        12187303601,
+        12187262242,
+        12187288714,
+        12187341500,
+        12187271237,
+        12187341020
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\Tokyo Matcha.otf"
+    },
+    {
+      "name": "shop icon",
+      "replace_ids": [
+        17619445340
+      ],
+      "mode": "local",
+      "enabled": true,
+      "local_path": "C:\\Users\\User\\Downloads\\shop 12.png"
+    }
+  ]
+}
